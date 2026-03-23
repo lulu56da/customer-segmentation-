@@ -1,0 +1,58 @@
+Columns:
+['Customer_ID', 'Age', 'Gender', 'City', 'Join_Date', 'Last_Purchase_Date', 'Recency_Days', 'Purchase_Frequency', 'Total_Spend', 'Avg_Order_Value', 'Preferred_Category', 'Payment_Method']
+
+Info:
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 500 entries, 0 to 499
+Data columns (total 12 columns):
+ #   Column              Non-Null Count  Dtype  
+---  ------              --------------  -----  
+ 0   Customer_ID         500 non-null    object 
+ 1   Age                 500 non-null    int64  
+ 2   Gender              500 non-null    object 
+ 3   City                500 non-null    object 
+ 4   Join_Date           500 non-null    object 
+ 5   Last_Purchase_Date  500 non-null    object 
+ 6   Recency_Days        500 non-null    int64  
+ 7   Purchase_Frequency  500 non-null    int64  
+ 8   Total_Spend         500 non-null    float64
+ 9   Avg_Order_Value     500 non-null    float64
+ 10  Preferred_Category  500 non-null    object 
+ 11  Payment_Method      500 non-null    object 
+dtypes: float64(2), int64(3), object(7)
+memory usage: 47.0+ KB
+
+
+Head:
+  Customer_ID  Age  Gender         City   Join_Date Last_Purchase_Date  Recency_Days  Purchase_Frequency  Total_Spend  Avg_Order_Value Preferred_Category Payment_Method
+0   CUST_0001   47  Female      Chennai  2025-09-13         2025-04-02           352                  37     75440.31          2038.93           Clothing    Credit Card
+1   CUST_0002   58    Male       Mumbai  2025-11-24         2026-02-23            25                   8     77872.20          9734.02           Clothing            UPI
+2   CUST_0003   29  Female  Bhubaneswar  2025-10-08         2025-03-21           364                  16     36221.11          2263.82        Electronics    Net Banking
+3   CUST_0004   21    Male  Bhubaneswar  2026-02-14         2026-01-18            61                  15     22991.88          1532.79          Groceries     Debit Card
+4   CUST_0005   51    Male      Kolkata  2026-01-10         2025-08-04           228                  18     37036.27          2057.57           Clothing           Cash
+
+Nulls:
+Customer_ID           0
+Age                   0
+Gender                0
+City                  0
+Join_Date             0
+Last_Purchase_Date    0
+Recency_Days          0
+Purchase_Frequency    0
+Total_Spend           0
+Avg_Order_Value       0
+Preferred_Category    0
+Payment_Method        0
+
+Describe:
+              Age  Recency_Days  Purchase_Frequency   Total_Spend  Avg_Order_Value
+count  500.000000    500.000000          500.000000    500.000000       500.000000
+mean    39.790000    182.128000           25.226000  52680.671360      4882.013120
+std     12.131126    102.927196           14.240242  28593.301891      9957.798571
+min     18.000000      1.000000            1.000000   1099.730000        55.250000
+25%     29.750000     96.000000           13.000000  28330.302500      1023.260000
+50%     40.000000    179.500000           25.000000  54206.290000      2163.445000
+75%     50.000000    265.000000           38.000000  77270.107500      4405.912500
+max     60.000000    364.000000           50.000000  99972.660000     91397.780000
+
